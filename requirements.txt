@@ -1,0 +1,12 @@
+tensorflow==2.13.0
+fastapi
+streamlit
+numpy 
+pandas
+matplotlib
+uvicorn
+pymongo
+scikit-learn
+pillow
+pydantic
+requests
